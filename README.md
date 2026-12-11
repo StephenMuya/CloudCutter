@@ -39,6 +39,8 @@ Engineering teams routinely over-provision Kubernetes pods and Docker containers
         ▼
 [6. GitHub PR] ─────────► Opens PR with diff, telemetry comparison, and cost savings
 
+---
+
 Core Safety Invariants
 CloudCutter is designed around strict engineering guardrails rather than blind LLM trust:
 
@@ -82,3 +84,5 @@ Project Roadmap
 
 License
 This project is open-source under the license included in the repository.
+
+---
