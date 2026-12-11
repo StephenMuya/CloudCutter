@@ -38,10 +38,12 @@ Engineering teams routinely over-provision Kubernetes pods and Docker containers
         │
         ▼
 [6. GitHub PR] ─────────► Opens PR with diff, telemetry comparison, and cost savings
+```
 
 ---
 
-Core Safety Invariants
+## Core Safety Invariants
+
 CloudCutter is designed around strict engineering guardrails rather than blind LLM trust:
 
 Deterministic Sizing, Semantic LLM: A deterministic Python policy engine computes exact CPU and memory targets from cgroup/Prometheus metrics. The LLM handles manifest AST patching, crash-log diagnosis, and PR summaries.
@@ -56,7 +58,10 @@ ROI Gate: Skips services whose projected monthly savings fall below a configurab
 
 Headless & Git-Native: No separate dashboard to maintain. Developers interact via CLI, REST API/webhooks, and standard GitHub Pull Requests.
 
-Planned Tech Stack
+---
+
+## Planned Tech Stack
+
 Core & API: Python 3.12+, FastAPI, Pydantic v2
 
 State & Queue: PostgreSQL (SQLAlchemy 2.0, Alembic), Redis
@@ -71,7 +76,10 @@ AI Reasoning: Nebius Token Factory API (NVIDIA Nemotron)
 
 Git Automation: GitPython, PyGithub
 
-Project Roadmap
+---
+
+## Project Roadmap
+
 [x] System architecture, sizing policy, and safety contract specification
 
 [ ] Phase 1: Repository scaffolding, Docker sandbox runner, k6 telemetry collector, and deterministic sizing engine
@@ -82,7 +90,10 @@ Project Roadmap
 
 [ ] Phase 4: Kubernetes ephemeral namespace runner, Prometheus PromQL collector, and benchmark suite
 
-License
+---
+
+## License
+
 This project is open-source under the license included in the repository.
 
 ---
